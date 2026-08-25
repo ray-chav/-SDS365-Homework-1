@@ -12,9 +12,9 @@ output:
 I'm Rachel Chavez, an undergraduate at the University of Texas at Austin, pursuing degrees in both **Statistics & Data Science** and **Philosophy**.
 
 When I got to tea shops I usually order:
-- Oolong/jasmine/Earl Grey milk tea
-- 0% added sugar
-- Less ice
-- Coconut/lychee/star jelly (depending on what's available)
+* Oolong/jasmine/Earl Grey milk tea
+* 0% added sugar
+* Less ice
+* Coconut/lychee/star jelly (depending on what's available)
 
 This site was last updated on `r Sys.time()`.
