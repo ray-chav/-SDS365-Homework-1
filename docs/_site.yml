@@ -10,8 +10,6 @@ navbar:
 
 output:
   html_document:
-    #theme: flatly
-    #css: style.css
-    #toc: true
+    theme: "journal"
     includes:
-      after_body: footer.html
+        after_body: footer.html
